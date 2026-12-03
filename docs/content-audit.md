@@ -27,14 +27,25 @@ These details are present in the existing checked-in portfolio content. They sho
 | LMO Services - Admission Canada & France | https://lmoservices-canada.vercel.app | Admissions service website | Description and stack retained from checked-in project record; live project not independently inspected here |
 | LMO SHOP SERVICES | https://new-pro-ecommerce-demo.vercel.app | E-commerce project | Description and stack retained from checked-in project record; only the actual GitHub repository is linked |
 | AfroPulse | https://afro-pulse.netlify.app | Professional network for African talent and the diaspora | Description and stack retained from checked-in project record; only the actual GitHub repository is linked |
+| LMO ÉCOUTE | https://lmo-ecoute.vercel.app · https://github.com/AkmelFed12/LMO-ECOUTE | Listening and support platform with optional anonymity, consent before automated processing, private conversation links, practical guidance, and verified references when relevant | Live site and public repository inspected on 2026-12-01; technologies taken from the repository README and package manifest |
+| Texas GrillZ | https://texasgrillz.vercel.app | Independent restaurant website concept centered on burgers, grilled food, barbecue, and a filterable visual menu | Public site inspected on 2026-12-03; it says the project was not commissioned or validated by Texas GrillZ, dish names and images are illustrative, and addresses/hours are pending confirmation. No technology stack or repository URL is claimed. |
 
-Repository URLs shown only where the checked-in data contains a GitHub repository: LMO SHOP SERVICES and AfroPulse. Vercel dashboard URLs previously stored in the project data were removed from the repository-link field because they are not GitHub repositories.
+Repository URLs are shown only for actual GitHub repositories: LMO SHOP SERVICES, AfroPulse, and LMO ÉCOUTE. Vercel dashboard URLs previously stored in the project data were removed from the repository-link field because they are not GitHub repositories.
+
+### LMO ÉCOUTE verification
+
+- The public site at `https://lmo-ecoute.vercel.app` was reachable and its public landing page was reviewed.
+- The public repository README describes a private listening and support platform. The landing page states that an account is not required, the visitor may remain anonymous, consent is requested before automated processing, and sensitive topics are not sent to the response service.
+- The site describes practical guidance, verified religious references when relevant, private conversation links, and explicitly says LMO IA is not a replacement for a professional or emergency service.
+- The repository identifies Next.js 15, TypeScript, Neon PostgreSQL, Drizzle ORM, Cloudflare Workers AI, and an optional Groq fallback. No claim is made that an AI model is trained on conversations.
+- The portfolio links to the reachable live site and the actual public GitHub repository. The illustration is a portfolio-created composition using the project's published emblem; it is not presented as a screenshot of the live interface.
 
 ## Assets
 
 - Portrait: `public/images/ladji-moussa-profile.jpeg`
-- Project previews: checked-in desktop/mobile images for LMO Quran Learning, LMO Digital Academy, LMO Services, LMO SHOP SERVICES, and AfroPulse.
-- ASAA has no checked-in screenshot; its project page uses the localized graceful preview fallback.
+- Project previews: checked-in desktop/mobile images for LMO Quran Learning, LMO Digital Academy, LMO Services, LMO SHOP SERVICES, and AfroPulse; a checked-in hero image for ASAA.
+- LMO ÉCOUTE emblem copied from its public repository to `public/images/lmo-ecoute-embleme.png`; the portfolio illustration is `public/images/lmo-ecoute-cover.svg`.
+- Texas GrillZ portfolio cover: original vector illustration at `public/images/texas-grillz-cover.svg`; it is not presented as a screenshot of the live website.
 - CV PDF: `public/CV_LADJI_MOUSSA_OUATTARA.pdf` (confirm current accuracy before publishing).
 
 ## Missing or requiring confirmation

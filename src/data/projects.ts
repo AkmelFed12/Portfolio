@@ -14,6 +14,27 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    id: 6,
+    slug: 'lmo-ecoute',
+    title: 'LMO ÉCOUTE',
+    description:
+      "Plateforme d'écoute et d'accompagnement, avec une IA qui propose des pistes concrètes et des références vérifiées lorsqu'elles sont pertinentes.",
+    tech: ['Next.js 15', 'TypeScript', 'Neon PostgreSQL', 'Drizzle ORM', 'Cloudflare Workers AI', 'Groq'],
+    link: 'https://lmo-ecoute.vercel.app',
+    github: 'https://github.com/AkmelFed12/LMO-ECOUTE',
+    image: '/images/lmo-ecoute-cover.svg',
+  },
+  {
+    id: 7,
+    slug: 'texas-grillz',
+    title: 'Texas GrillZ',
+    description:
+      'Concept indépendant de site vitrine pour Texas GrillZ, avec une identité visuelle autour des burgers, grillades et barbecue.',
+    tech: [],
+    link: 'https://texasgrillz.vercel.app',
+    image: '/images/texas-grillz-cover.svg',
+  },
+  {
     id: 0,
     slug: 'asaa-officiel',
     title: 'ASAA Officiel',

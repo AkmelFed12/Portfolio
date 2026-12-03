@@ -14,7 +14,7 @@ export const site = {
 };
 
 export function getSiteUrl() {
-  return process.env.NEXT_PUBLIC_SITE_URL || site.siteUrl;
+  return (process.env.NEXT_PUBLIC_SITE_URL || site.siteUrl).replace(/\/+$/, '');
 }
 
 export type LocalizedProject = SourceProject & {
@@ -25,6 +25,50 @@ export type LocalizedProject = SourceProject & {
 };
 
 const projectCopy: Record<string, LocalizedProject['copy']> = {
+  'texas-grillz': {
+    en: {
+      description: 'An independent website concept for Texas GrillZ, with a visual identity built around burgers, grilled food and barbecue.',
+      objective: 'Present a bold restaurant concept through a visual menu experience designed to work on desktop and mobile.',
+      features: [
+        'A visual menu with filters for burgers, grilled food, chicken and sides.',
+        'A warm visual identity that puts grill imagery and the food concept first.',
+        'Independent concept: Texas GrillZ did not commission or validate this website.',
+        'Dish names and images are illustrative, not an official menu; restaurant addresses and hours are pending confirmation.',
+      ],
+    },
+    fr: {
+      description: 'Un concept indépendant de site vitrine pour Texas GrillZ, avec une identité visuelle autour des burgers, grillades et barbecue.',
+      objective: 'Présenter un concept de restaurant à travers une expérience de menu visuelle, pensée pour ordinateur et mobile.',
+      features: [
+        'Un menu visuel avec des filtres pour les burgers, grillades, poulet et accompagnements.',
+        'Une identité chaleureuse qui met en avant l’univers du grill et des plats.',
+        'Concept indépendant : Texas GrillZ n’a ni commandé ni validé ce site.',
+        'Les plats et images sont illustratifs, pas une carte officielle ; les adresses et horaires restent à confirmer.',
+      ],
+    },
+  },
+  'lmo-ecoute': {
+    en: {
+      description: 'A listening and support platform where LMO IA offers practical next steps and verified references when relevant.',
+      objective: 'Let people describe a concern without a required account and receive practical guidance in a private, clearly bounded space.',
+      features: [
+        'No account required; people can remain anonymous and return through a private conversation link.',
+        'Consent is requested before automated processing; sensitive topics are not sent to the response service.',
+        'Verified Quran and hadith references are shared when relevant; the service does not replace a qualified professional.',
+        'Cloudflare Workers AI is primary; Groq is an optional fallback when configured and consent is recorded.',
+      ],
+    },
+    fr: {
+      description: 'Une plateforme d’écoute et d’accompagnement où LMO IA propose des pistes concrètes et des références vérifiées lorsqu’elles sont pertinentes.',
+      objective: 'Permettre à chacun de décrire une préoccupation sans compte obligatoire et de recevoir des pistes concrètes dans un espace privé et clairement délimité.',
+      features: [
+        'Aucun compte obligatoire : chacun peut rester anonyme et retrouver un échange grâce à un lien privé.',
+        'Le consentement est demandé avant le traitement automatisé ; les sujets sensibles ne sont pas transmis au service de réponse.',
+        'Des références vérifiées du Coran et des hadiths sont proposées lorsqu’elles sont pertinentes ; le service ne remplace pas un professionnel qualifié.',
+        'Cloudflare Workers AI est le service principal ; Groq peut servir de secours s’il est configuré et si le consentement est enregistré.',
+      ],
+    },
+  },
   'asaa-officiel': {
     en: {
       description: 'A website for the Association des Serviteurs d’Allah Azawajal, with information about the association and its 2026 Islamic Quiz.',

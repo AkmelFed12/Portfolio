@@ -482,7 +482,7 @@ body::before {
   .site-header { position: sticky; top: 0; z-index: 20; background: color-mix(in srgb, var(--paper) 90%, transparent); border-bottom: 1px solid var(--line); backdrop-filter: blur(14px); }
   .nav-shell { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
   .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); font-weight: 750; letter-spacing: -.03em; text-decoration: none; }
-  .brand-mark { display: grid; width: 34px; height: 34px; place-items: center; border-radius: 10px; color: #fff; background: var(--green); font-size: .75rem; letter-spacing: -.08em; }
+  .brand-mark { display: block; width: 34px; height: 34px; flex: none; border-radius: 10px; object-fit: cover; }
   .nav-menu, .nav-links, .nav-actions { display: flex; align-items: center; gap: 20px; }
   .nav-link, .locale-switch { color: var(--muted-ink); text-decoration: none; font-size: .88rem; font-weight: 600; }
   .nav-link:hover, .nav-link.active, .locale-switch:hover { color: var(--ink); }

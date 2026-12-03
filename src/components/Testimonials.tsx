@@ -11,6 +11,10 @@ const englishVersions: Record<number, { title: string; text: string }> = {
     title: 'Team Lead',
     text: 'Ladji is a committed developer who brings creative solutions to technical challenges. I recommend him for any project.',
   },
+  3: {
+    title: 'Gbane Karamoko',
+    text: 'Ladji is a one of the best developer that I know. I recommend him for any website project.',
+  },
 };
 
 export default function Testimonials({ items, locale }: { items: Testimonial[]; locale: Locale }) {

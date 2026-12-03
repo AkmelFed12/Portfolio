@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="background" x1="120" y1="65" x2="1050" y2="620" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#21140F"/>
+      <stop offset="1" stop-color="#0D0B0A"/>
+    </linearGradient>
+    <linearGradient id="bun" x1="570" y1="227" x2="570" y2="315" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7BD61"/>
+      <stop offset="1" stop-color="#B95924"/>
+    </linearGradient>
+    <linearGradient id="patty" x1="570" y1="326" x2="570" y2="383" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#63301B"/>
+      <stop offset="1" stop-color="#27130E"/>
+    </linearGradient>
+    <linearGradient id="bottom-bun" x1="570" y1="390" x2="570" y2="435" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E9A64D"/>
+      <stop offset="1" stop-color="#A94720"/>
+    </linearGradient>
+    <filter id="shadow" x="346" y="207" width="449" height="273" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+  </defs>
+  <path fill="url(#background)" d="M0 0h1200v675H0z"/>
+  <path stroke="#D35C28" stroke-opacity=".24" stroke-width="2" d="M0 535c154-86 254-86 389 0s235 86 377 0 256-86 434 0"/>
+  <circle cx="570" cy="339" r="238" stroke="#E67535" stroke-opacity=".14"/>
+  <circle cx="570" cy="339" r="193" stroke="#E67535" stroke-opacity=".1"/>
+  <ellipse cx="570" cy="446" fill="#000" fill-opacity=".72" rx="198" ry="28" filter="url(#shadow)"/>
+  <path fill="#E27337" d="M357 322c18-91 98-151 213-151s195 60 213 151H357Z"/>
+  <path fill="url(#bun)" d="M364 315c12-84 91-137 206-137s194 53 206 137H364Z"/>
+  <path stroke="#FFE5A2" stroke-linecap="round" stroke-width="5" d="m474 225 5 1m41-16 5 1m46 4 5 1m47 14 5 1m-181 42 5 1m109-31 5 1m70 39 5 1"/>
+  <path fill="#4F8E3B" d="M371 320c24-22 37 10 62-4s42 13 68 0 39 9 66-2 42 13 68-1 48 10 79-2l14 31H373l-2-22Z"/>
+  <path fill="#F0C33F" d="m378 342 53-11 38 14 47-16 42 13 44-14 40 14 41-12 37 11 5 25H381l-3-24Z"/>
+  <path fill="url(#patty)" d="M381 355c8-13 30-15 45-7 13-16 34-13 46-3 15-15 36-14 50-2 14-14 35-12 48-1 14-14 37-11 48 1 16-12 37-9 49 5 16-9 37-4 49 7 12 1 22 7 24 16l-12 15H388l-7-31Z"/>
+  <path stroke="#E98A48" stroke-linecap="round" stroke-opacity=".8" stroke-width="4" d="m426 372 31-4m48 13 36-5m57-8 29 5m31 12 35-4"/>
+  <path fill="url(#bottom-bun)" d="M389 394h362c-10 34-72 56-181 56s-171-22-181-56Z"/>
+  <path fill="#E86D2F" d="M156 180c-17 19-17 42 0 61m-24-45c-10 12-10 26 0 38m743-65c-15 18-15 40 0 58m25-43c-9 11-9 24 0 35"/>
+  <path fill="#F4B648" d="m882 250 12 24 27 4-20 19 5 27-24-13-24 13 5-27-20-19 27-4 12-24Z"/>
+  <text x="64" y="90" fill="#F4B648" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" letter-spacing="5">BURGERS · GRILLADES · BARBECUE</text>
+  <text x="64" y="585" fill="#FFF6E9" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="800" letter-spacing="2">TEXAS GRILLZ</text>
+  <text x="66" y="622" fill="#D9B99D" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="3">INDEPENDENT WEBSITE CONCEPT</text>
+</svg>

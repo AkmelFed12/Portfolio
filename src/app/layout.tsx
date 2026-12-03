@@ -11,6 +11,9 @@ const geistMono = Geist_Mono({ subsets: ['latin'], variable: '--font-geist-mono'
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
+  verification: {
+    google: 'bkngyJ70EJS3M0ekxvR_5lOuc4UKmMMa30Lo23yuYeo',
+  },
   title: {
     default: 'Ladji Moussa OUATTARA | Founder of LMO Services',
     template: '%s | Ladji Moussa OUATTARA',
@@ -34,9 +37,9 @@ export const metadata: Metadata = {
   creator: 'Ladji Moussa OUATTARA',
   publisher: 'LMO Services',
   icons: {
-    icon: '/favicon.svg',
-    shortcut: '/favicon.svg',
-    apple: '/apple-touch-icon.svg',
+    icon: '/favicon.svg?v=2',
+    shortcut: '/favicon.svg?v=2',
+    apple: '/apple-touch-icon.png',
   },
   alternates: {
     canonical: '/',

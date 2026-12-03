@@ -1,10 +1,11 @@
 'use client';
 
 import Link from 'next/link';
+import Image from 'next/image';
 import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import type { Locale } from '@/content/portfolio';
-import { localizedPath, projects } from '@/content/portfolio';
+import { localizedPath, projects, site } from '@/content/portfolio';
 import type { Dictionary } from '@/content/dictionary';
 import ThemeToggle from '@/components/ThemeToggle';
 
@@ -35,8 +36,8 @@ export default function LocaleNav({ locale, t }: { locale: Locale; t: Dictionary
     <header className="site-header">
       <nav className="shell nav-shell" aria-label={t.nav.primary}>
         <Link className="brand" href={localizedPath(locale)} onClick={() => setOpen(false)}>
-          <span className="brand-mark">LM</span>
-          <span>Ladji Moussa</span>
+          <Image className="brand-mark" src="/favicon.svg" alt="" width={34} height={34} unoptimized />
+          <span>{site.name}</span>
         </Link>
         <button className={`menu-button ${open ? 'is-open' : ''}`} type="button" aria-expanded={open} aria-controls="site-menu" aria-label={open ? t.nav.close : t.nav.menu} onClick={() => setOpen((value) => !value)}>
           <span aria-hidden="true">{open ? '×' : '☰'}</span>
